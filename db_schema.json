@@ -1,0 +1,140 @@
+[
+  {
+    "Tabla": "products",
+    "Columna": "id",
+    "Tipo de Dato": "bigint",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "supermarket_id",
+    "Tipo de Dato": "integer",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "name",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "raw_name",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "price",
+    "Tipo de Dato": "numeric",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "unit_amount",
+    "Tipo de Dato": "numeric",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "unit",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "price_per_unit",
+    "Tipo de Dato": "numeric",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "category",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "url",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "scraped_at",
+    "Tipo de Dato": "timestamp with time zone",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "products",
+    "Columna": "image_url",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "id",
+    "Tipo de Dato": "integer",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "supermarket_id",
+    "Tipo de Dato": "integer",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "started_at",
+    "Tipo de Dato": "timestamp with time zone",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "finished_at",
+    "Tipo de Dato": "timestamp with time zone",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "status",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "products_scraped",
+    "Tipo de Dato": "integer",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "scrape_log",
+    "Columna": "error_message",
+    "Tipo de Dato": "text",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "supermarkets",
+    "Columna": "id",
+    "Tipo de Dato": "integer",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "supermarkets",
+    "Columna": "name",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "NO"
+  },
+  {
+    "Tabla": "supermarkets",
+    "Columna": "base_url",
+    "Tipo de Dato": "character varying",
+    "Permite Nulos": "YES"
+  },
+  {
+    "Tabla": "supermarkets",
+    "Columna": "created_at",
+    "Tipo de Dato": "timestamp with time zone",
+    "Permite Nulos": "YES"
+  }
+]
