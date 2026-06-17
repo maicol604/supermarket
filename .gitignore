@@ -1,0 +1,28 @@
+# --- Ignorar Módulos y Entornos de Python ---
+# Entornos virtuales
+venv/
+env/
+ENV/
+.env
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencias de Python (instaladas con pip)
+site-packages/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Ignorar Configuración del IDE y Sistema Operativo ---
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
+*.swp
